@@ -1,0 +1,20 @@
+{
+  "name": "arize_otel",
+  "package": "arize-otel",
+  "version": "1.0.0",
+  "title": "مكتبة arize_otel — مكتبة arize للغة APL للغة APL",
+  "description": "مكتبة arize للغة APL. كلمات عربية للغة APL تلف حزمة arize.",
+  "entry": "arize_otel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arize-otel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arize_otel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arize_otel"
+}
